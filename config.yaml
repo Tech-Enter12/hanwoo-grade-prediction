@@ -1,0 +1,11 @@
+# 기상 스트레스 지수(CSI) 가중치
+csi_scenarios:
+  B_standard:
+    alpha: 1.0
+    beta:  0.5
+    gamma: 0.3
+
+# 층화 매칭 (50_stratified_matching.py)
+matching:
+  min_stratum_size: 4      # 한 묶음에 필요한 최소 마릿수
+  treatment_col: csi_90d   # 더웠는지 나누는 기준

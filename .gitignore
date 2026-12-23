@@ -1,0 +1,11 @@
+data/
+models/
+output/
+submission/
+*.csv
+*.parquet
+*.pkl
+.env
+__pycache__/
+.venv/
+.ipynb_checkpoints/
